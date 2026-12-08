@@ -44,5 +44,4 @@ Base URL: `https://PROJECT_ID.supabase.co/rest/v1`
 
 ## Pull Requests
 
-- My Pull Request to my partner's repository (merged): PASTE_LINK_HERE
-- My partner's Pull Request to my repository (merged): PASTE_LINK_HERE
+- My partner's Pull Request to my repository (merged): (https://github.com/vistula-team-project-73861/vistula-task-manager-extended/pull/1)
