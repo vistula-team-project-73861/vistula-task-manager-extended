@@ -1,0 +1,5 @@
+{
+  "supabaseUrl": "PASTE_NEW_PROJECT_URL_HERE",
+  "supabasePublishableKey": "PASTE_NEW_PUBLISHABLE_KEY_HERE",
+  "tableName": "tasks"
+}

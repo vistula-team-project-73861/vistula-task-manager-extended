@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advanced Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Task Manager</h1>
+    <p>Student ID: <span id="student-id">73861</span></p>
+
+    <p id="status-message" role="status" aria-live="polite"></p>
+
+    <section>
+      <h2>Categories</h2>
+      <form id="category-form" class="row">
+        <label for="category-name">New category</label>
+        <input type="text" id="category-name" required>
+        <button type="submit" id="category-submit">Add category</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Task</h2>
+      <form id="task-form">
+        <label for="task-title">Title</label>
+        <input type="text" id="task-title" required>
+
+        <label for="task-description">Description</label>
+        <input type="text" id="task-description">
+
+        <label for="task-category">Category</label>
+        <select id="task-category" required></select>
+
+        <div class="form-actions">
+          <button type="submit" id="task-submit">Add task</button>
+          <button type="button" id="task-cancel" hidden>Cancel edit</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2>Filters</h2>
+      <div class="row">
+        <label for="filter-category">Category</label>
+        <select id="filter-category"></select>
+
+        <label for="filter-status">Status</label>
+        <select id="filter-status">
+          <option value="all">All</option>
+          <option value="incomplete">Incomplete</option>
+          <option value="completed">Completed</option>
+        </select>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tasks</h2>
+      <div id="task-list"></div>
+    </section>
+
+    <p><a id="statistics-link" href="statistics.html">Statistics page</a></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
