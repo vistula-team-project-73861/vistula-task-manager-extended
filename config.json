@@ -1,5 +1,5 @@
 {
-  "supabaseUrl": "PASTE_NEW_PROJECT_URL_HERE",
-  "supabasePublishableKey": "PASTE_NEW_PUBLISHABLE_KEY_HERE",
+  "supabaseUrl": "https://pssjgarhqpdoibaqtupm.supabase.co",
+  "supabasePublishableKey": "sb_publishable_7aaETzWnjRsqipL3w4XcmQ_XtFw-LDZ",
   "tableName": "tasks"
 }
